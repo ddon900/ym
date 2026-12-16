@@ -43,6 +43,9 @@ jobs:
             exit $code
           fi
 
+      - name: 🔍 Filter to 10 movie CMS sites
+        run: python filter.py
+
       - name: Commit if changed
         id: commit
         run: |
