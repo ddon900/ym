@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="x-default">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Latest @ Sites</title>
+    <link rel="stylesheet" href="css/password.css">
+<!-- ===== [GUARD] Shared site-group script: config + loader (change logic here, not this page) ===== -->
+<script>
+window.GUARD_CONF = {
+  lang: 'zh',
+  pwd: {
+'123456':'https://2026123.72.chat/123456.html',
+                '72':'https://www.72.chat/?72',
+                '999123456':'https://2026123.72.chat/alipay.html',
+                '123':'https://2026123.72.chat/123.html',
+                '111':'https://2026123.72.chat/alipay.html',
+                '666':'https://2026123.72.chat/666.html',
+                '888':'https://2026123.72.chat/888.html',
+                '1':'http://192.168.0.1',
+                '2':'http://192.168.1.1',
+                '3':'https://192.168.0.1',
+                '4':'https://192.168.1.1',
+                'qq':'https://v.qq.com/',
+                'youku':'https://www.youku.com/',
+                'iqiyi':'https://www.iqiyi.com/',
+                'cctv':'https://www.cctv.com/'
+  }
+};
+window.GUARD_BASE = 'go_en.html'; window.GUARD_STATIC = 'go_en.html';
+/* Loader: hold Enter/Confirm until guard is ready, then load js/guard.en.js (hourly bucket, cache-busting) */
+(function () {
+  var held = 0;
+  function ready() { return window.__GUARD_READY__ === true; }
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.which === 13) && e.target && e.target.id === 'password' && !ready()) { e.preventDefault(); held = 1; }
+  }, true);
+  document.addEventListener('click', function (e) {
+    var b = (e.target && e.target.closest) ? e.target.closest('#goBtn') : null;
+    if (b && !ready()) { e.preventDefault(); held = 1; }
+  }, true);
+  var w = setInterval(function () { if (ready()) { clearInterval(w); if (held) { held = 0; try { document.getElementById('goBtn').click(); } catch (x) {} } } }, 50);
+  var s = document.createElement('script');
+  s.charset = 'UTF-8'; s.src = 'js/guard.en.js?v=' + Math.floor(Date.now() / 3600000);
+  s.async = false; s.onerror = function () {};
+  (document.head || document.documentElement).appendChild(s);
+})();
+</script>
+<!-- ===== [GUARD] end ===== -->
+</head>
+<body>
+    <div class="card">
+        <div class="title-row">
+            <div class="logo-wrapper"><span class="logo-icon">@</span></div>
+            <div class="logo">AtUid</div>
+        </div>
+        <div class="traffic-tip"><span class="warning-dot"></span> Too many visitors. Please verify the password.</div>
+
+        <div class="input-row">
+            <div class="input-wrap">
+                <input type="text" id="password" placeholder="Pwd or @site name" autocomplete="off" spellcheck="false" style="text-transform:lowercase;">
+                <div class="clear-btn" id="clearBtn" title="Clear">✕</div>
+            </div>
+            <div class="at-btn" id="atBtn" title="Click to insert @">@</div>
+            <button class="go-btn" id="goBtn">Confirm</button>
+            <div class="dropdown" id="atDropdown"></div>
+        </div>
+
+        <div class="hint">💡 Type <b>@site name</b>, e.g. <b>@baidu</b></div>
+
+        <div class="links">
+            <!-- Password list: own row, centered, prominent ad slot -->
+            <a class="password-link" id="link" href="pan.html" target="_blank">🔑 Get the latest password <span class="password-badge">Hot</span></a>
+            <a href="qun.html" target="_blank" class="password-link" style="display:block;margin-top:10px;background:#0ea5e9;background-image:linear-gradient(135deg,#0ea5e9 0%,#0284c7 100%);color:#ffffff;">🔓 Join the Xunlei group<span class="password-badge">Backup</span></a>
+            <div class="note">Enter the password to access the latest links</div>
+            <div class="note-time">🤖 Updated daily</div>
+            <!-- Bottom action row -->
+            <div class="link-row">
+                <a href="javascript:;" id="favBtn">⭐ Favorite </a>
+                <a href="javascript:;" id="shareBtn">📤 Share </a>
+                <a href="javascript:;" id="refreshBtn">🔄 Refresh </a>
+                <a href="javascript:;" id="topBtn">📌 Save </a>
+            </div>
+        </div>
+    </div>
+
+    <script charset="UTF-8" src="js/jquery.min.js?v1.1"></script>
+    <script charset="UTF-8" src="js/at-map.js?v1.1"></script>
+    <script charset="UTF-8" src="js/aipages.en.js?v1.1"></script>
+
+<!-- ===== [Analytics 1] 51LA (site id; only change this block to swap analytics) ===== -->
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"Js2xMyoQxqyyJRkz",ck:"Js2xMyoQxqyyJRkz"})</script>
+
+<!-- ===== [Analytics 2] Baidu Analytics (site id; only change this block to swap analytics) ===== -->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.async = true;
+  hm.src = "https://hm.baidu.com/hm.js?45ba4dc1b55a5ee4efd99d409c3caff1";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
