@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
   "wallpaper": "https://t.mwm.moe/pc/",
   "lives": [
     {
@@ -74,19 +74,19 @@
       "filterable": 1
     },
     {
-      "key": "seed_hhzy",
-      "name": "豪华资源",
+      "key": "seed_sdzy",
+      "name": "闪电资源",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "seed_sdzy",
-      "name": "闪电资源",
+      "key": "seed_hhzy",
+      "name": "豪华资源",
       "type": 1,
-      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -101,19 +101,19 @@
       "filterable": 1
     },
     {
-      "key": "seed_taopian",
-      "name": "淘片资源",
+      "key": "seed_ukzy",
+      "name": "U酷资源",
       "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "seed_ukzy",
-      "name": "U酷资源",
+      "key": "seed_taopian",
+      "name": "淘片资源",
       "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
