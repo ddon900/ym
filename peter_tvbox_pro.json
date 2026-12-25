@@ -74,15 +74,6 @@
       "filterable": 1
     },
     {
-      "key": "seed_sdzy",
-      "name": "闪电资源",
-      "type": 1,
-      "api": "https://sdzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "seed_hhzy",
       "name": "豪华资源",
       "type": 1,
@@ -101,19 +92,28 @@
       "filterable": 1
     },
     {
-      "key": "seed_ukzy",
-      "name": "U酷资源",
+      "key": "seed_taopian",
+      "name": "淘片资源",
       "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "seed_taopian",
-      "name": "淘片资源",
+      "key": "seed_sdzy",
+      "name": "闪电资源",
       "type": 1,
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "seed_ukzy",
+      "name": "U酷资源",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -269,16 +269,6 @@
           "哔哩"
         ]
       }
-    },
-    {
-      "name": "freejson",
-      "type": 0,
-      "url": "https://h5.freejson.xyz/player/?url="
-    },
-    {
-      "name": "8090",
-      "url": "https://www.8090g.cn/?url=",
-      "type": 0
     },
     {
       "name": "789",
